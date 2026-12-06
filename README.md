@@ -1,4 +1,4 @@
 - studying AI
-- new to github, still figuring things out
+- new to linux and github, still learning
 - mostly python, on fedora
 - building small tools for my own laptop
