@@ -1,3 +1,3 @@
 I like creating stuff.
 
-Mostly Linux, Python and whatever I feel like building next.
+Most of my projects start with something that annoys me on my laptop.
